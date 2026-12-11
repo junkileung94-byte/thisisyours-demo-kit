@@ -1,0 +1,6 @@
+# System files
+.DS_Store
+Thumbs.db
+
+# Your own notes from a demo run stay on your computer
+my-notes/

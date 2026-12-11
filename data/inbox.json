@@ -1,0 +1,166 @@
+{
+  "as_of": "2026-12-01T08:00",
+  "inbox": "hello@tidypine.example.com",
+  "messages": [
+    {
+      "id": "E01",
+      "received": "2026-11-26T09:14",
+      "from_name": "Renata Kowal",
+      "from_email": "renata.kowal@example.com",
+      "subject": "Booking a clean",
+      "body": "Hi there,\n\nCan I book a regular clean for Thursday, December 3, in the morning? We're in Alcona (Innisfil), 3 bedrooms and 2 bathrooms, about 1,600 sq ft.\n\nThanks,\nRenata Kowal\n705-555-0138"
+    },
+    {
+      "id": "E02",
+      "received": "2026-11-26T11:02",
+      "from_name": "Simon Barlow",
+      "from_email": "simon.barlow@example.com",
+      "subject": "Price for a deep clean",
+      "body": "Hello, how much is a deep clean? House in Barrie, about 1,800 sq ft. Family is coming for the holidays and the place needs a proper going-over sometime in mid-December.\n\nSimon"
+    },
+    {
+      "id": "E03",
+      "received": "2026-11-26T11:40",
+      "from_name": "Harriet Quill",
+      "from_email": "harriet.quill@example.com",
+      "subject": "Not happy with yesterday's clean",
+      "body": "Hi,\n\nYour team cleaned my house yesterday afternoon. The main bathroom wasn't done properly. There's still soap scum on the shower glass and the baseboards were skipped completely, which I specifically asked about. Photos attached.\n\nI've used you before and this isn't like you. What can you do?\n\nHarriet Quill"
+    },
+    {
+      "id": "E04",
+      "received": "2026-11-26T15:30",
+      "from_name": "Tunde Achebe",
+      "from_email": "tunde.achebe@example.com",
+      "subject": "Do you bring your own stuff?",
+      "body": "Quick question before I book. Do you bring your own cleaning supplies, or do I need to have them ready? And what kind of products do you use? My partner gets headaches from strong scents.\n\nTunde"
+    },
+    {
+      "id": "E05",
+      "received": "2026-11-27T08:05",
+      "from_name": "Laurel Fenwick",
+      "from_email": "laurel.fenwick@example.com",
+      "subject": "Every two weeks?",
+      "body": "Hi Tidy Pine,\n\nI'd like a standard clean every two weeks. House in Midhurst, about 2,000 sq ft, 4 bed 3 bath. Wednesdays work best, mornings if possible, starting the week of December 7.\n\nLaurel Fenwick\n705-555-0141"
+    },
+    {
+      "id": "E06",
+      "received": "2026-11-27T09:03",
+      "from_name": "Domain Services Dept",
+      "from_email": "renewals@domain-alerts.example.com",
+      "subject": "URGENT: tidypine domain expires in 24 hours",
+      "body": "FINAL NOTICE. Your domain listing will be cancelled in 24 hours. To avoid losing your website and email, pay the renewal of $389.00 now at the secure link below.\n\nhttp://domain-alerts.example.com/renew?id=88412\n\nIgnore this message at your own risk."
+    },
+    {
+      "id": "E07",
+      "received": "2026-11-27T12:47",
+      "from_name": "Marcus Ellery",
+      "from_email": "marcus.ellery@example.com",
+      "subject": "Add oven and fridge to next week",
+      "body": "Hi, for my clean next Thursday (Dec 3), can you add the inside of the oven and the fridge? Thanks!\n\nMarcus Ellery"
+    },
+    {
+      "id": "E08",
+      "received": "2026-11-27T14:20",
+      "from_name": "Fiona McAndrew",
+      "from_email": "fiona.mcandrew@example.com",
+      "subject": "Quote for a big house",
+      "body": "Hi, we just moved into a 3,200 sq ft house in south Barrie, 5 bedrooms and 4 bathrooms. Looking for a regular clean, maybe every two weeks. What would that cost?\n\nFiona McAndrew"
+    },
+    {
+      "id": "E09",
+      "received": "2026-11-28T10:15",
+      "from_name": "Wendy Strand",
+      "from_email": "wendy.strand@example.com",
+      "subject": "Saturdays?",
+      "body": "Do you work Saturdays? I work all week. Barrie, small condo.\n\nWendy"
+    },
+    {
+      "id": "E10",
+      "received": "2026-11-28T13:33",
+      "from_name": "Gilles Lapointe",
+      "from_email": "gilles.lapointe@example.com",
+      "subject": "Cleaning in Orillia",
+      "body": "Bonjour, do you clean in Orillia? Bungalow, 1,200 sq ft, one time before we list it for sale.\n\nGilles Lapointe"
+    },
+    {
+      "id": "E11",
+      "received": "2026-11-28T16:48",
+      "from_name": "Kevin Ng",
+      "from_email": "kevin.ng@example.com",
+      "subject": "Carpet cleaning",
+      "body": "Hi, do you do carpet steam cleaning? Our living room and stairs need it badly.\n\nKevin"
+    },
+    {
+      "id": "E12",
+      "received": "2026-11-29T19:22",
+      "from_name": "Desmond Pike",
+      "from_email": "desmond.pike@example.com",
+      "subject": "Refund",
+      "body": "I had the deep clean on Wednesday and honestly it wasn't worth $290. I want a full refund.\n\nDesmond Pike"
+    },
+    {
+      "id": "E13",
+      "received": "2026-11-29T20:05",
+      "from_name": "Delia Rourke",
+      "from_email": "delia.rourke@example.com",
+      "subject": "Office cleaning",
+      "body": "Hello, I manage a small law office in downtown Barrie, about 1,500 sq ft. We'd want a clean once a week after hours. Can you send a price?\n\nDelia Rourke"
+    },
+    {
+      "id": "E14",
+      "received": "2026-11-30T07:58",
+      "from_name": "Owen Brask",
+      "from_email": "owen.brask@example.com",
+      "subject": "Move my Dec 7 clean?",
+      "body": "Morning! Can we move my clean on Monday, December 7, to Wednesday, December 9, same time? Thanks.\n\nOwen"
+    },
+    {
+      "id": "E15",
+      "received": "2026-11-30T09:12",
+      "from_name": "Ben Hollis",
+      "from_email": "ben.hollis@example.com",
+      "subject": "how much",
+      "body": "how much for a clean? next week sometime"
+    },
+    {
+      "id": "E16",
+      "received": "2026-11-30T11:40",
+      "from_name": "Anika Moreau",
+      "from_email": "anika.moreau@example.com",
+      "subject": "Move-out clean Dec 15",
+      "body": "Hello,\n\nI'm moving out of my condo in Innisfil and need a move-out clean on Tuesday, December 15, in the morning. 2 bedrooms, 1 bathroom, about 950 sq ft.\n\nAnika Moreau\n705-555-0148"
+    },
+    {
+      "id": "E17",
+      "received": "2026-11-30T13:25",
+      "from_name": "Carmen Pratt",
+      "from_email": "carmen.pratt@example.com",
+      "subject": "Payment",
+      "body": "Hi, how do I pay? Can I pay cash? And do you need my card number ahead of time?\n\nCarmen"
+    },
+    {
+      "id": "E18",
+      "received": "2026-11-30T15:02",
+      "from_name": "Patrick Doyle",
+      "from_email": "patrick.doyle@example.com",
+      "subject": "Dogs",
+      "body": "We've got two big dogs. Is that a problem for your cleaners?\n\nPatrick"
+    },
+    {
+      "id": "E19",
+      "received": "2026-11-30T17:44",
+      "from_name": "Nora Guthrie",
+      "from_email": "nora.guthrie@example.com",
+      "subject": "My neighbour recommended you",
+      "body": "Hi! My neighbour uses you and loves you. What's the price of a standard clean for a 2-bedroom townhouse in Innisfil, about 1,300 sq ft?\n\nNora"
+    },
+    {
+      "id": "E20",
+      "received": "2026-12-01T07:10",
+      "from_name": "Talia Brennick",
+      "from_email": "talia.brennick@example.com",
+      "subject": "Need to cancel tomorrow",
+      "body": "Hi, sorry, something came up and I need to cancel tomorrow's clean (Wednesday). Can we just pick it up at the next one?\n\nTalia Brennick"
+    }
+  ]
+}

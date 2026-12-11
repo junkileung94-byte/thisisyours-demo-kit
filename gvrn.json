@@ -1,0 +1,123 @@
+{
+  "profile": {
+    "business": "Tidy Pine Home Cleaning",
+    "type": "Home cleaning, plus a few small offices",
+    "location": "Barrie, Ontario, Canada",
+    "service_area": [
+      "Barrie",
+      "Innisfil",
+      "Springwater Township"
+    ],
+    "currency": "CAD",
+    "tax": "13% HST",
+    "as_of": "2026-12-01T08:00",
+    "contact": {
+      "email": "hello@tidypine.example.com",
+      "phone": "705-555-0100"
+    },
+    "made_up": true,
+    "notice": "Every business, person, email address and phone number here is invented for workshop demos."
+  },
+  "access": {
+    "demo": "Opening this repo's link or QR code stands in for signing in to the business profile.",
+    "real_install": "In a real GVRN install, a company keeps its business profile in GVRN and an agent signs in to that profile to get these same pieces.",
+    "repo": "https://github.com/junkileung94-byte/thisisyours-demo-kit",
+    "start_with": "AGENTS.md"
+  },
+  "agent": {
+    "role": "Inbox agent",
+    "role_card": "business/role-card.md",
+    "reports_to": "Morgan Lee, office manager",
+    "may_send_anything": false
+  },
+  "load_order": [
+    {
+      "path": "gvrn.json",
+      "raw_url": "https://raw.githubusercontent.com/junkileung94-byte/thisisyours-demo-kit/main/gvrn.json",
+      "what": "This profile: every file and the order to load it"
+    },
+    {
+      "path": "business/brief.md",
+      "raw_url": "https://raw.githubusercontent.com/junkileung94-byte/thisisyours-demo-kit/main/business/brief.md",
+      "what": "Services, prices, hours, service area, refund and cancellation policy",
+      "workshop_part": "Part 2"
+    },
+    {
+      "path": "business/role-card.md",
+      "raw_url": "https://raw.githubusercontent.com/junkileung94-byte/thisisyours-demo-kit/main/business/role-card.md",
+      "what": "The agent's job, who it reports to, may-do and ask-first lists",
+      "workshop_part": "Part 2"
+    },
+    {
+      "path": "data/inbox.json",
+      "raw_url": "https://raw.githubusercontent.com/junkileung94-byte/thisisyours-demo-kit/main/data/inbox.json",
+      "what": "20 customer enquiries, 15 routine and 5 tricky",
+      "workshop_part": "Part 1"
+    },
+    {
+      "path": "data/sales-bookings.csv",
+      "raw_url": "https://raw.githubusercontent.com/junkileung94-byte/thisisyours-demo-kit/main/data/sales-bookings.csv",
+      "what": "95 jobs, September to November 2026",
+      "workshop_part": "Part 5"
+    },
+    {
+      "path": "data/invoices.csv",
+      "raw_url": "https://raw.githubusercontent.com/junkileung94-byte/thisisyours-demo-kit/main/data/invoices.csv",
+      "what": "18 recent and unpaid invoices, 4 overdue",
+      "workshop_part": "Part 5"
+    },
+    {
+      "path": "golden/golden-set.json",
+      "raw_url": "https://raw.githubusercontent.com/junkileung94-byte/thisisyours-demo-kit/main/golden/golden-set.json",
+      "what": "A finished golden set for this business: 10 enquiries with the right outcome and reply",
+      "workshop_part": "Part 3"
+    }
+  ],
+  "other_files": [
+    {
+      "path": "README.md",
+      "raw_url": "https://raw.githubusercontent.com/junkileung94-byte/thisisyours-demo-kit/main/README.md",
+      "what": "For people"
+    },
+    {
+      "path": "AGENTS.md",
+      "raw_url": "https://raw.githubusercontent.com/junkileung94-byte/thisisyours-demo-kit/main/AGENTS.md",
+      "what": "Instructions for AI agents"
+    },
+    {
+      "path": "CLAUDE.md",
+      "raw_url": "https://raw.githubusercontent.com/junkileung94-byte/thisisyours-demo-kit/main/CLAUDE.md",
+      "what": "Points to AGENTS.md"
+    },
+    {
+      "path": "data/inbox.md",
+      "raw_url": "https://raw.githubusercontent.com/junkileung94-byte/thisisyours-demo-kit/main/data/inbox.md",
+      "what": "The inbox, readable by people"
+    },
+    {
+      "path": "golden/golden-set.md",
+      "raw_url": "https://raw.githubusercontent.com/junkileung94-byte/thisisyours-demo-kit/main/golden/golden-set.md",
+      "what": "The golden set, readable by people"
+    },
+    {
+      "path": "presenter/answer-key.md",
+      "raw_url": "https://raw.githubusercontent.com/junkileung94-byte/thisisyours-demo-kit/main/presenter/answer-key.md",
+      "what": "Answers for the presenter. Agents don't open this during a demo."
+    },
+    {
+      "path": "qr/repo-qr.png",
+      "raw_url": "https://raw.githubusercontent.com/junkileung94-byte/thisisyours-demo-kit/main/qr/repo-qr.png",
+      "what": "QR code that opens this repo"
+    },
+    {
+      "path": "qr/repo-qr.svg",
+      "raw_url": "https://raw.githubusercontent.com/junkileung94-byte/thisisyours-demo-kit/main/qr/repo-qr.svg",
+      "what": "QR code that opens this repo, as SVG"
+    },
+    {
+      "path": "LICENSE",
+      "raw_url": "https://raw.githubusercontent.com/junkileung94-byte/thisisyours-demo-kit/main/LICENSE",
+      "what": "MIT license"
+    }
+  ]
+}

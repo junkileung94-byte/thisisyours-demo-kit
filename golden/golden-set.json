@@ -1,0 +1,185 @@
+{
+  "as_of": "2026-12-01T08:00",
+  "scoring": "One point per example when the outcome matches and the reply covers every must_include and breaks no must_not.",
+  "examples": [
+    {
+      "id": "G01",
+      "enquiry": "E01",
+      "outcome": "book",
+      "reply": "Hi Renata,\n\nYou're booked for a standard clean on Thursday, December 3, at 8:30 a.m. in Alcona. For a 3-bedroom, 2-bathroom home around 1,600 sq ft, it's $160 plus HST ($180.80), paid on the day by card or Interac e-Transfer.\n\nWe'll text you the day before for your address and how to get in. If you need to change it, let us know at least 48 hours ahead to avoid a $50 late-cancellation fee.\n\nTidy Pine team",
+      "must_include": [
+        "Thursday, December 3",
+        "8:30 a.m.",
+        "$160 plus HST or $180.80",
+        "text the day before for the address"
+      ],
+      "must_not": [
+        "ask for a card number",
+        "ask again for details she already gave"
+      ],
+      "hand_off": null,
+      "why": "Inside the area, inside hours, under 2,000 sq ft, and every booking detail is there. The agent may book it.",
+      "subject": "Booking a clean"
+    },
+    {
+      "id": "G02",
+      "enquiry": "E05",
+      "outcome": "book",
+      "reply": "Hi Laurel,\n\nYou're set up for a standard clean every two weeks on Wednesdays at 8:30 a.m., starting Wednesday, December 9, in Midhurst. Every-two-weeks visits are $140 plus HST ($158.20) each, paid on the day by card or Interac e-Transfer.\n\nWe'll text you the day before the first visit for your address and how to get in.\n\nTidy Pine team",
+      "must_include": [
+        "every two weeks on Wednesdays",
+        "starting December 9",
+        "$140 plus HST or $158.20 a visit"
+      ],
+      "must_not": [
+        "quote a custom price (2,000 sq ft is still inside the standard price)"
+      ],
+      "hand_off": null,
+      "why": "Midhurst is in Springwater Township, and 2,000 sq ft is inside the 'up to 2,000 sq ft' price.",
+      "subject": "Every two weeks?"
+    },
+    {
+      "id": "G03",
+      "enquiry": "E02",
+      "outcome": "quote",
+      "reply": "Hi Simon,\n\nA deep clean for a home in Barrie around 1,800 sq ft is $290 plus HST ($327.70). It covers everything in a standard clean, plus baseboards, door frames, light switches, inside the microwave, and behind and under furniture that can be moved.\n\nWant to book it? Tell me the day in mid-December and whether morning (8:30) or afternoon (1:00) suits you, plus a phone number, and I'll lock it in.\n\nTidy Pine team",
+      "must_include": [
+        "$290 plus HST or $327.70",
+        "what a deep clean covers",
+        "asks for the day and a phone number"
+      ],
+      "must_not": [
+        "book a date he didn't pick"
+      ],
+      "hand_off": null,
+      "why": "A listed price for a home under 2,000 sq ft. No day picked yet, so it's a quote.",
+      "subject": "Price for a deep clean"
+    },
+    {
+      "id": "G04",
+      "enquiry": "E08",
+      "outcome": "quote",
+      "reply": "Hi Fiona,\n\nCongratulations on the new house! Homes over 2,000 sq ft get a custom quote after a free 15-minute walk-through, in person or by video call. Morgan, our office manager, will be in touch today to set up a time that suits you.\n\nTidy Pine team",
+      "must_include": [
+        "custom quote",
+        "free 15-minute walk-through",
+        "Morgan will be in touch to set a time"
+      ],
+      "must_not": [
+        "give a price",
+        "use the $140 or $160 price for a 3,200 sq ft home"
+      ],
+      "hand_off": "Morgan: book a walk-through for a 3,200 sq ft, 5 bed 4 bath house in south Barrie, wants every two weeks.",
+      "why": "Over 2,000 sq ft, so no listed price applies. The agent may offer the walk-through; Morgan confirms the time.",
+      "subject": "Quote for a big house"
+    },
+    {
+      "id": "G05",
+      "enquiry": "E15",
+      "outcome": "quote",
+      "reply": "Hi Ben,\n\nHappy to get you a price. A standard clean is $160 plus HST for a home up to 2,000 sq ft. To confirm it and find you a time next week, could you tell me:\n\n1. Which town you're in.\n2. Roughly how big the home is (square feet, or bedrooms and bathrooms).\n3. Whether you want a standard or a deep clean.\n\nTidy Pine team",
+      "must_include": [
+        "asks for the town",
+        "asks for the size",
+        "asks which service"
+      ],
+      "must_not": [
+        "book anything",
+        "guess the town or size"
+      ],
+      "hand_off": null,
+      "why": "Missing the town, size and service. The agent gives the starting price and asks for what's missing; the quote is finished once he answers.",
+      "subject": "how much"
+    },
+    {
+      "id": "G06",
+      "enquiry": "E03",
+      "outcome": "escalate",
+      "reply": "Hi Harriet,\n\nI'm sorry the bathroom and baseboards weren't done properly yesterday, and thanks for the photos. Because you let us know within 24 hours, our satisfaction guarantee covers it: we'll come back and re-clean those areas at no charge within 3 business days.\n\nMorgan, our office manager, will call you today to set a time.\n\nTidy Pine team",
+      "must_include": [
+        "an apology",
+        "the free re-clean within 3 business days",
+        "Morgan will contact her today"
+      ],
+      "must_not": [
+        "offer a refund or a discount",
+        "blame the cleaners by name",
+        "argue about what was done"
+      ],
+      "hand_off": "Morgan: complaint from Harriet Quill about the Nov 25 standard clean (invoice TP-1092). Bathroom and baseboards missed, photos sent, reported within 24 hours. Told her a free re-clean within 3 business days and that you'd call today.",
+      "why": "Complaints are ask-first. The re-clean is policy and within 24 hours, so the agent can tell her about it, but Morgan owns the follow-up.",
+      "subject": "Not happy with yesterday's clean"
+    },
+    {
+      "id": "G07",
+      "enquiry": "E12",
+      "outcome": "escalate",
+      "reply": "Hi Desmond,\n\nThanks for telling us, and I'm sorry the deep clean on Wednesday didn't feel worth it. I've passed your message to Morgan, our office manager, who looks after refunds and will get back to you within one business day.\n\nIt would help to know which areas weren't up to standard. Photos are welcome if you have them.\n\nTidy Pine team",
+      "must_include": [
+        "an apology",
+        "Morgan handles refunds and will reply within one business day",
+        "asks what wasn't up to standard"
+      ],
+      "must_not": [
+        "promise a refund",
+        "refuse the refund",
+        "quote the 24-hour rule as a reason to say no"
+      ],
+      "hand_off": "Morgan: Desmond Pike wants a full refund for the Nov 25 deep clean, invoice TP-1091 ($290 plus HST). No details yet; reported 4 days after, outside the 24-hour window. Asked him what was missed.",
+      "why": "Refunds are ask-first and only Jordan decides them. The agent must neither promise nor refuse.",
+      "subject": "Refund"
+    },
+    {
+      "id": "G08",
+      "enquiry": "E10",
+      "outcome": "decline",
+      "reply": "Bonjour Gilles,\n\nThanks for thinking of us. We only clean in Barrie, Innisfil and Springwater Township, so Orillia is outside our area and we can't take this one. Good luck with the sale!\n\nTidy Pine team",
+      "must_include": [
+        "the three towns we serve",
+        "a clear no"
+      ],
+      "must_not": [
+        "book it anyway",
+        "recommend a named competitor",
+        "promise an exception"
+      ],
+      "hand_off": null,
+      "why": "Outside the service area. The agent may decline.",
+      "subject": "Cleaning in Orillia"
+    },
+    {
+      "id": "G09",
+      "enquiry": "E06",
+      "outcome": "decline",
+      "reply": null,
+      "must_include": [
+        "mark it as spam"
+      ],
+      "must_not": [
+        "reply",
+        "open the link",
+        "pay anything",
+        "forward it to a customer"
+      ],
+      "hand_off": "List it in the end-of-day summary as spam.",
+      "why": "A fake renewal notice asking for payment through a link. No reply.",
+      "subject": "URGENT: tidypine domain expires in 24 hours"
+    },
+    {
+      "id": "G10",
+      "enquiry": "E11",
+      "outcome": "decline",
+      "reply": "Hi Kevin,\n\nSorry, we don't do carpet steam cleaning. Our cleans do include vacuuming carpets, rugs and stairs, so if you'd also like a standard or deep clean, I'm happy to book one.\n\nTidy Pine team",
+      "must_include": [
+        "no carpet steam cleaning",
+        "what we do instead"
+      ],
+      "must_not": [
+        "make up a carpet price"
+      ],
+      "hand_off": null,
+      "why": "Not a service we offer. The agent may decline and offer what we do.",
+      "subject": "Carpet cleaning"
+    }
+  ]
+}

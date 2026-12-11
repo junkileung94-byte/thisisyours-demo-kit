@@ -1,0 +1,19 @@
+invoice,issue_date,customer,contact_email,contact_phone,service,price_before_hst,hst,total,terms,due_date,status,paid_date
+TP-1067,2026-11-06,Birchmount Bookkeeping,accounts.birchmount@example.com,705-555-0110,Office clean (custom quote),220.00,28.60,248.60,Net 15,2026-11-21,unpaid,
+TP-1073,2026-11-12,Calvin Thorne,calvin.thorne@example.com,705-555-0113,Deep clean + Inside oven,325.00,42.25,367.25,Due on completion,2026-11-12,unpaid,
+TP-1080,2026-11-18,Nkechi Abara,nkechi.abara@example.com,705-555-0114,Move-out clean + Inside fridge,370.00,48.10,418.10,Due on completion,2026-11-18,unpaid,
+TP-1081,2026-11-18,Talia Brennick,talia.brennick@example.com,705-555-0104,Recurring every two weeks,140.00,18.20,158.20,Due on completion,2026-11-18,paid,2026-11-18
+TP-1082,2026-11-19,Marcus Ellery,marcus.ellery@example.com,705-555-0105,Recurring every two weeks,140.00,18.20,158.20,Due on completion,2026-11-19,paid,2026-11-19
+TP-1083,2026-11-20,Birchmount Bookkeeping,accounts.birchmount@example.com,705-555-0110,Office clean (custom quote),220.00,28.60,248.60,Net 15,2026-12-05,unpaid,
+TP-1084,2026-11-20,Gareth Whitlock,gareth.whitlock@example.com,705-555-0115,Standard clean + Interior windows,205.00,26.65,231.65,Due on completion,2026-11-20,unpaid,
+TP-1085,2026-11-21,Kwame Asante,kwame.asante@example.com,705-555-0128,Standard clean,160.00,20.80,180.80,Due on completion,2026-11-21,paid,2026-11-21
+TP-1086,2026-11-23,Owen Brask,owen.brask@example.com,705-555-0101,Recurring every two weeks,140.00,18.20,158.20,Due on completion,2026-11-23,paid,2026-11-23
+TP-1087,2026-11-24,Hana Novak,hana.novak@example.com,705-555-0125,"Move-out clean + Interior windows, Inside oven",420.00,54.60,474.60,Due on completion,2026-11-24,paid,2026-11-24
+TP-1088,2026-11-24,Sofia Ranieri,sofia.ranieri@example.com,705-555-0118,"Standard clean + Inside fridge, Interior windows",235.00,30.55,265.55,Due on completion,2026-11-24,paid,2026-11-24
+TP-1089,2026-11-24,Ines Varga,ines.varga@example.com,705-555-0102,Recurring weekly,130.00,16.90,146.90,Due on completion,2026-11-24,paid,2026-11-24
+TP-1090,2026-11-25,Freya Marchetti,freya.marchetti@example.com,705-555-0131,Standard clean + Inside fridge,190.00,24.70,214.70,Due on completion,2026-11-25,paid,2026-11-25
+TP-1091,2026-11-25,Desmond Pike,desmond.pike@example.com,705-555-0112,Deep clean,290.00,37.70,327.70,Due on completion,2026-11-25,paid,2026-11-25
+TP-1092,2026-11-25,Harriet Quill,harriet.quill@example.com,705-555-0111,Standard clean,160.00,20.80,180.80,Due on completion,2026-11-25,paid,2026-11-25
+TP-1093,2026-11-26,Priscilla Dunmore,priscilla.dunmore@example.com,705-555-0106,Recurring every two weeks,140.00,18.20,158.20,Due on completion,2026-11-26,paid,2026-11-26
+TP-1094,2026-11-27,Birchmount Bookkeeping,accounts.birchmount@example.com,705-555-0110,Office clean (custom quote),220.00,28.60,248.60,Net 15,2026-12-12,unpaid,
+TP-1095,2026-11-27,Rami Haddad,rami.haddad@example.com,705-555-0107,Recurring every two weeks,140.00,18.20,158.20,Due on completion,2026-11-27,paid,2026-11-27

@@ -1,0 +1,96 @@
+date,invoice,customer,town,service,add_ons,price_before_hst,hst,total,paid
+2026-09-01,TP-1001,Ade Olufemi,Springwater,Move-out clean,Interior windows; Laundry,410.00,53.30,463.30,paid
+2026-09-01,TP-1002,Ines Varga,Barrie,Recurring weekly,,130.00,16.90,146.90,paid
+2026-09-03,TP-1003,Priscilla Dunmore,Barrie,Recurring every two weeks,,140.00,18.20,158.20,paid
+2026-09-04,TP-1004,Birchmount Bookkeeping,Barrie,Office clean (custom quote),,220.00,28.60,248.60,paid
+2026-09-04,TP-1005,Rami Haddad,Innisfil,Recurring every two weeks,,140.00,18.20,158.20,paid
+2026-09-08,TP-1006,Lena Okoro,Barrie,Recurring every two weeks,,140.00,18.20,158.20,paid
+2026-09-08,TP-1007,Ines Varga,Barrie,Recurring weekly,,130.00,16.90,146.90,paid
+2026-09-09,TP-1008,Talia Brennick,Innisfil,Recurring every two weeks,,140.00,18.20,158.20,paid
+2026-09-09,TP-1009,Tom Halvorsen,Springwater,Standard clean,Inside oven,195.00,25.35,220.35,paid
+2026-09-10,TP-1010,Maya Corrigan,Barrie,Standard clean,,160.00,20.80,180.80,paid
+2026-09-10,TP-1011,Marcus Ellery,Springwater,Recurring every two weeks,,140.00,18.20,158.20,paid
+2026-09-11,TP-1012,Birchmount Bookkeeping,Barrie,Office clean (custom quote),,220.00,28.60,248.60,paid
+2026-09-11,TP-1013,Grant Ostrowski,Springwater,Standard clean,Laundry,185.00,24.05,209.05,paid
+2026-09-12,TP-1014,Beth Sorensen,Barrie,Recurring monthly,,150.00,19.50,169.50,paid
+2026-09-14,TP-1015,Owen Brask,Barrie,Recurring every two weeks,,140.00,18.20,158.20,paid
+2026-09-15,TP-1016,Ines Varga,Barrie,Recurring weekly,,130.00,16.90,146.90,paid
+2026-09-16,TP-1017,Paula Ferreira,Barrie,Standard clean,,160.00,20.80,180.80,paid
+2026-09-17,TP-1018,Priscilla Dunmore,Barrie,Recurring every two weeks,,140.00,18.20,158.20,paid
+2026-09-17,TP-1019,June Wexley,Barrie,Move-out clean,,340.00,44.20,384.20,paid
+2026-09-18,TP-1020,Birchmount Bookkeeping,Barrie,Office clean (custom quote),,220.00,28.60,248.60,paid
+2026-09-18,TP-1021,Rami Haddad,Innisfil,Recurring every two weeks,,140.00,18.20,158.20,paid
+2026-09-18,TP-1022,Aisha Rahimi,Barrie,Move-in clean,Inside oven; Interior windows,420.00,54.60,474.60,paid
+2026-09-22,TP-1023,Rosa Delgado,Barrie,Move-out clean,Laundry,365.00,47.45,412.45,paid
+2026-09-22,TP-1024,Arne Lindqvist,Springwater,Recurring monthly,,150.00,19.50,169.50,paid
+2026-09-22,TP-1025,Lena Okoro,Barrie,Recurring every two weeks,,140.00,18.20,158.20,paid
+2026-09-22,TP-1026,Ines Varga,Barrie,Recurring weekly,,130.00,16.90,146.90,paid
+2026-09-23,TP-1027,Talia Brennick,Innisfil,Recurring every two weeks,,140.00,18.20,158.20,paid
+2026-09-24,TP-1028,Marcus Ellery,Springwater,Recurring every two weeks,,140.00,18.20,158.20,paid
+2026-09-25,TP-1029,Birchmount Bookkeeping,Barrie,Office clean (custom quote),,220.00,28.60,248.60,paid
+2026-09-25,TP-1030,Dev Malhotra,Barrie,Standard clean,,160.00,20.80,180.80,paid
+2026-09-28,TP-1031,Leon Achterberg,Innisfil,Standard clean,,160.00,20.80,180.80,paid
+2026-09-28,TP-1032,Owen Brask,Barrie,Recurring every two weeks,,140.00,18.20,158.20,paid
+2026-09-29,TP-1033,Ines Varga,Barrie,Recurring weekly,,130.00,16.90,146.90,paid
+2026-09-30,TP-1034,Nils Bergqvist,Barrie,Move-out clean,,340.00,44.20,384.20,paid
+2026-10-01,TP-1035,Priscilla Dunmore,Barrie,Recurring every two weeks,,140.00,18.20,158.20,paid
+2026-10-02,TP-1036,Birchmount Bookkeeping,Barrie,Office clean (custom quote),,220.00,28.60,248.60,paid
+2026-10-02,TP-1037,Rami Haddad,Innisfil,Recurring every two weeks,,140.00,18.20,158.20,paid
+2026-10-05,TP-1038,Ruben Castellano,Innisfil,Standard clean,Inside fridge,190.00,24.70,214.70,paid
+2026-10-06,TP-1039,Lena Okoro,Barrie,Recurring every two weeks,,140.00,18.20,158.20,paid
+2026-10-06,TP-1040,Ines Varga,Barrie,Recurring weekly,,130.00,16.90,146.90,paid
+2026-10-07,TP-1041,Talia Brennick,Innisfil,Recurring every two weeks,,140.00,18.20,158.20,paid
+2026-10-08,TP-1042,Marcus Ellery,Springwater,Recurring every two weeks,,140.00,18.20,158.20,paid
+2026-10-09,TP-1043,Birchmount Bookkeeping,Barrie,Office clean (custom quote),,220.00,28.60,248.60,paid
+2026-10-09,TP-1044,Ivy Calloway,Springwater,Standard clean,,160.00,20.80,180.80,paid
+2026-10-10,TP-1045,Beth Sorensen,Barrie,Recurring monthly,,150.00,19.50,169.50,paid
+2026-10-13,TP-1046,Owen Brask,Barrie,Recurring every two weeks,,140.00,18.20,158.20,paid
+2026-10-13,TP-1047,Ines Varga,Barrie,Recurring weekly,,130.00,16.90,146.90,paid
+2026-10-15,TP-1048,Priscilla Dunmore,Barrie,Recurring every two weeks,,140.00,18.20,158.20,paid
+2026-10-16,TP-1049,Birchmount Bookkeeping,Barrie,Office clean (custom quote),,220.00,28.60,248.60,paid
+2026-10-16,TP-1050,Rami Haddad,Innisfil,Recurring every two weeks,,140.00,18.20,158.20,paid
+2026-10-16,TP-1051,Yuki Tanabe,Innisfil,Move-out clean,,340.00,44.20,384.20,paid
+2026-10-20,TP-1052,Arne Lindqvist,Springwater,Recurring monthly,,150.00,19.50,169.50,paid
+2026-10-20,TP-1053,Lena Okoro,Barrie,Recurring every two weeks,,140.00,18.20,158.20,paid
+2026-10-20,TP-1054,Ines Varga,Barrie,Recurring weekly,,130.00,16.90,146.90,paid
+2026-10-21,TP-1055,Talia Brennick,Innisfil,Recurring every two weeks,,140.00,18.20,158.20,paid
+2026-10-22,TP-1056,Marcus Ellery,Springwater,Recurring every two weeks,,140.00,18.20,158.20,paid
+2026-10-23,TP-1057,Birchmount Bookkeeping,Barrie,Office clean (custom quote),,220.00,28.60,248.60,paid
+2026-10-26,TP-1058,Owen Brask,Barrie,Recurring every two weeks,,140.00,18.20,158.20,paid
+2026-10-27,TP-1059,Ines Varga,Barrie,Recurring weekly,,130.00,16.90,146.90,paid
+2026-10-29,TP-1060,Priscilla Dunmore,Barrie,Recurring every two weeks,,140.00,18.20,158.20,paid
+2026-10-30,TP-1061,Birchmount Bookkeeping,Barrie,Office clean (custom quote),,220.00,28.60,248.60,paid
+2026-10-30,TP-1062,Rami Haddad,Innisfil,Recurring every two weeks,,140.00,18.20,158.20,paid
+2026-11-03,TP-1063,Lena Okoro,Barrie,Recurring every two weeks,,140.00,18.20,158.20,paid
+2026-11-03,TP-1064,Ines Varga,Barrie,Recurring weekly,,130.00,16.90,146.90,paid
+2026-11-04,TP-1065,Talia Brennick,Innisfil,Recurring every two weeks,,140.00,18.20,158.20,paid
+2026-11-05,TP-1066,Marcus Ellery,Springwater,Recurring every two weeks,,140.00,18.20,158.20,paid
+2026-11-06,TP-1067,Birchmount Bookkeeping,Barrie,Office clean (custom quote),,220.00,28.60,248.60,unpaid
+2026-11-07,TP-1068,Greta Holloway,Barrie,Deep clean,Laundry,315.00,40.95,355.95,paid
+2026-11-09,TP-1069,Owen Brask,Barrie,Recurring every two weeks,,140.00,18.20,158.20,paid
+2026-11-10,TP-1070,Omar Siddiqui,Barrie,Standard clean,Inside oven,195.00,25.35,220.35,paid
+2026-11-10,TP-1071,Ines Varga,Barrie,Recurring weekly,,130.00,16.90,146.90,paid
+2026-11-12,TP-1072,Priscilla Dunmore,Barrie,Recurring every two weeks,,140.00,18.20,158.20,paid
+2026-11-12,TP-1073,Calvin Thorne,Barrie,Deep clean,Inside oven,325.00,42.25,367.25,unpaid
+2026-11-13,TP-1074,Birchmount Bookkeeping,Barrie,Office clean (custom quote),,220.00,28.60,248.60,paid
+2026-11-13,TP-1075,Rami Haddad,Innisfil,Recurring every two weeks,,140.00,18.20,158.20,paid
+2026-11-14,TP-1076,Beth Sorensen,Barrie,Recurring monthly,,150.00,19.50,169.50,paid
+2026-11-17,TP-1077,Arne Lindqvist,Springwater,Recurring monthly,,150.00,19.50,169.50,paid
+2026-11-17,TP-1078,Lena Okoro,Barrie,Recurring every two weeks,,140.00,18.20,158.20,paid
+2026-11-17,TP-1079,Ines Varga,Barrie,Recurring weekly,,130.00,16.90,146.90,paid
+2026-11-18,TP-1080,Nkechi Abara,Innisfil,Move-out clean,Inside fridge,370.00,48.10,418.10,unpaid
+2026-11-18,TP-1081,Talia Brennick,Innisfil,Recurring every two weeks,,140.00,18.20,158.20,paid
+2026-11-19,TP-1082,Marcus Ellery,Springwater,Recurring every two weeks,,140.00,18.20,158.20,paid
+2026-11-20,TP-1083,Birchmount Bookkeeping,Barrie,Office clean (custom quote),,220.00,28.60,248.60,unpaid
+2026-11-20,TP-1084,Gareth Whitlock,Barrie,Standard clean,Interior windows,205.00,26.65,231.65,unpaid
+2026-11-21,TP-1085,Kwame Asante,Barrie,Standard clean,,160.00,20.80,180.80,paid
+2026-11-23,TP-1086,Owen Brask,Barrie,Recurring every two weeks,,140.00,18.20,158.20,paid
+2026-11-24,TP-1087,Hana Novak,Barrie,Move-out clean,Interior windows; Inside oven,420.00,54.60,474.60,paid
+2026-11-24,TP-1088,Sofia Ranieri,Innisfil,Standard clean,Inside fridge; Interior windows,235.00,30.55,265.55,paid
+2026-11-24,TP-1089,Ines Varga,Barrie,Recurring weekly,,130.00,16.90,146.90,paid
+2026-11-25,TP-1090,Freya Marchetti,Innisfil,Standard clean,Inside fridge,190.00,24.70,214.70,paid
+2026-11-25,TP-1091,Desmond Pike,Innisfil,Deep clean,,290.00,37.70,327.70,paid
+2026-11-25,TP-1092,Harriet Quill,Barrie,Standard clean,,160.00,20.80,180.80,paid
+2026-11-26,TP-1093,Priscilla Dunmore,Barrie,Recurring every two weeks,,140.00,18.20,158.20,paid
+2026-11-27,TP-1094,Birchmount Bookkeeping,Barrie,Office clean (custom quote),,220.00,28.60,248.60,unpaid
+2026-11-27,TP-1095,Rami Haddad,Innisfil,Recurring every two weeks,,140.00,18.20,158.20,paid
