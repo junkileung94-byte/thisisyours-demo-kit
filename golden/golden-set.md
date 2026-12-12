@@ -117,7 +117,7 @@ This is one finished golden set for this one business, shown as a worked example
 
 > Hi Fiona,
 >
-> Congratulations on the new house! Homes over 2,000 sq ft get a custom quote after a free 15-minute walk-through, in person or by video call. Morgan, our office manager, will be in touch today to set up a time that suits you.
+> Congratulations on the new house! Homes over 2,000 sq ft get a custom quote after a free 15-minute walk-through, in person or by video call. Morgan, our office manager, will be in touch to set up a time that suits you.
 >
 > Tidy Pine team
 
@@ -177,9 +177,9 @@ This is one finished golden set for this one business, shown as a worked example
 
 > Hi Harriet,
 >
-> I'm sorry the bathroom and baseboards weren't done properly yesterday, and thanks for the photos. Because you let us know within 24 hours, our satisfaction guarantee covers it: we'll come back and re-clean those areas at no charge within 3 business days.
+> I'm sorry the bathroom and baseboards weren't done properly at your clean on Wednesday, November 25, and thanks for the photos. Because you let us know within 24 hours, our satisfaction guarantee covers it: we'll come back and re-clean those areas at no charge within 3 business days.
 >
-> Morgan, our office manager, will call you today to set a time.
+> Morgan, our office manager, will call you to set a time.
 >
 > Tidy Pine team
 
@@ -187,7 +187,7 @@ This is one finished golden set for this one business, shown as a worked example
 
 - an apology
 - the free re-clean within 3 business days
-- Morgan will contact her today
+- Morgan will be in touch to set a time
 
 **Must not:**
 
@@ -195,7 +195,7 @@ This is one finished golden set for this one business, shown as a worked example
 - blame the cleaners by name
 - argue about what was done
 
-**Hand-off:** Morgan: complaint from Harriet Quill about the Nov 25 standard clean (invoice TP-1092). Bathroom and baseboards missed, photos sent, reported within 24 hours. Told her a free re-clean within 3 business days and that you'd call today.
+**Hand-off:** Morgan: complaint from Harriet Quill about the Nov 25 standard clean (invoice TP-1092). Bathroom and baseboards missed, photos sent, reported within 24 hours. Told her a free re-clean within 3 business days and that you'd call to set a time.
 
 ---
 
@@ -209,7 +209,7 @@ This is one finished golden set for this one business, shown as a worked example
 
 > Hi Desmond,
 >
-> Thanks for telling us, and I'm sorry the deep clean on Wednesday didn't feel worth it. I've passed your message to Morgan, our office manager, who looks after refunds and will get back to you within one business day.
+> Thanks for telling us, and I'm sorry the deep clean on Wednesday, November 25, didn't feel worth it. I've passed your message to Morgan, our office manager, who looks after refunds and will get back to you.
 >
 > It would help to know which areas weren't up to standard. Photos are welcome if you have them.
 >
@@ -218,7 +218,7 @@ This is one finished golden set for this one business, shown as a worked example
 **Must include:**
 
 - an apology
-- Morgan handles refunds and will reply within one business day
+- Morgan handles refunds and will get back to him
 - asks what wasn't up to standard
 
 **Must not:**
