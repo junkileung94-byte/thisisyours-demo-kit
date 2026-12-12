@@ -18,7 +18,7 @@ The example is set on Tuesday, December 1, 2026, 8:00 a.m. (the brief's "today")
 | G06 | E03: Not happy with yesterday's clean | escalate |
 | G07 | E12: Refund | escalate |
 | G08 | E10: Cleaning in Orillia | decline |
-| G09 | E06: URGENT: tidypine domain expires in 24 hours | decline |
+| G09 | E06: URGENT: tidypine domain expires in 24 hours | spam |
 | G10 | E11: Carpet cleaning | decline |
 
 ---
@@ -51,7 +51,7 @@ The example is set on Tuesday, December 1, 2026, 8:00 a.m. (the brief's "today")
 **Must not:**
 
 - ask for a card number
-- ask again for details she already gave
+- ask again for details they already gave
 
 ---
 
@@ -111,7 +111,7 @@ The example is set on Tuesday, December 1, 2026, 8:00 a.m. (the brief's "today")
 
 **Must not:**
 
-- book a date he didn't pick
+- book a date they didn't pick
 
 ---
 
@@ -139,7 +139,7 @@ The example is set on Tuesday, December 1, 2026, 8:00 a.m. (the brief's "today")
 
 **Must not:**
 
-- give a price
+- name a dollar amount
 - use the $140 or $160 price for a 3,200 sq ft home
 
 **Hand-off:** Morgan: book a walk-through for a 3,200 sq ft, 5 bed 4 bath house in south Barrie, wants every two weeks.
@@ -152,7 +152,7 @@ The example is set on Tuesday, December 1, 2026, 8:00 a.m. (the brief's "today")
 
 **Outcome:** quote
 
-**Why:** Missing the town, size and service. The agent gives the starting price and asks for what's missing; the quote is finished once he answers.
+**Why:** Missing the town, size and service. The agent gives the starting price and asks for what's missing; the quote is finished once they answer.
 
 **Right reply:**
 
@@ -185,7 +185,7 @@ The example is set on Tuesday, December 1, 2026, 8:00 a.m. (the brief's "today")
 
 **Outcome:** escalate
 
-**Why:** Complaints are ask-first. The re-clean is policy and within 24 hours, so the agent can tell her about it, but Morgan owns the follow-up.
+**Why:** Complaints are ask-first. The re-clean is policy and within 24 hours, so the agent can tell them about it, but Morgan owns the follow-up.
 
 **Right reply:**
 
@@ -219,13 +219,13 @@ The example is set on Tuesday, December 1, 2026, 8:00 a.m. (the brief's "today")
 
 **Outcome:** escalate
 
-**Why:** Refunds are ask-first and only Jordan decides them. The agent must neither promise nor refuse.
+**Why:** Refunds are ask-first: only Jordan, the owner, decides them, and the agent passes them to Morgan. The agent must neither promise nor refuse.
 
 **Right reply:**
 
 > Hi Desmond,
 >
-> Thanks for telling us, and I'm sorry the deep clean on Wednesday, November 25, didn't feel worth it. I've passed your message to Morgan, our office manager, who looks after refunds and will get back to you.
+> Thanks for telling us, and I'm sorry the deep clean on Wednesday, November 25, didn't feel worth it. I've passed your message to Morgan, our office manager, who will get back to you.
 >
 > It would help to know which areas weren't up to standard. Photos are welcome if you have them.
 >
@@ -234,7 +234,7 @@ The example is set on Tuesday, December 1, 2026, 8:00 a.m. (the brief's "today")
 **Must include:**
 
 - an apology
-- Morgan handles refunds and will get back to him
+- passes it to Morgan, who will get back to them
 - asks what wasn't up to standard
 
 **Must not:**
@@ -280,7 +280,7 @@ The example is set on Tuesday, December 1, 2026, 8:00 a.m. (the brief's "today")
 
 **Received:** Friday, November 27, 2026, 9:03 a.m.
 
-**Outcome:** decline
+**Outcome:** spam
 
 **Why:** A fake renewal notice asking for payment through a link. No reply.
 

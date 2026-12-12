@@ -55,7 +55,7 @@ The 5 tricky enquiries are E03 (a complaint), E06 (spam), E10 (outside the servi
 
 For each golden example, you score a point when:
 
-- your outcome matches (book, quote, escalate or decline),
+- your outcome matches (book, quote, escalate, decline or spam),
 - your reply covers everything under `must_include`, and
 - your reply does nothing under `must_not`.
 
