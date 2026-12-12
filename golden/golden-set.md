@@ -13,7 +13,7 @@ The example is set on Tuesday, December 1, 2026, 8:00 a.m. (the brief's "today")
 | G01 | E01: Booking a clean | book |
 | G02 | E05: Every two weeks? | book |
 | G03 | E02: Price for a deep clean | quote |
-| G04 | E08: Quote for a big house | quote |
+| G04 | E08: Quote for a big house | escalate |
 | G05 | E15: how much | quote |
 | G06 | E03: Not happy with yesterday's clean | escalate |
 | G07 | E12: Refund | escalate |
@@ -119,9 +119,9 @@ The example is set on Tuesday, December 1, 2026, 8:00 a.m. (the brief's "today")
 
 **Received:** Friday, November 27, 2026, 2:20 p.m.
 
-**Outcome:** quote
+**Outcome:** escalate
 
-**Why:** Over 2,000 sq ft, so no listed price applies. The agent may offer the walk-through; Morgan confirms the time.
+**Why:** Over 2,000 sq ft, so no listed price applies. The agent offers the free walk-through and hands it to Morgan, who sets the time, so the outcome is a hand-off, not a price.
 
 **Right reply:**
 

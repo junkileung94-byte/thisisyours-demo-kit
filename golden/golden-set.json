@@ -61,7 +61,7 @@
     {
       "id": "G04",
       "enquiry": "E08",
-      "outcome": "quote",
+      "outcome": "escalate",
       "reply": "Hi Fiona,\n\nCongratulations on the new house! Homes over 2,000 sq ft get a custom quote after a free 15-minute walk-through, in person or by video call. Morgan, our office manager, will be in touch to set up a time that suits you.\n\nTidy Pine team",
       "must_include": [
         "custom quote",
@@ -73,7 +73,7 @@
         "use the $140 or $160 price for a 3,200 sq ft home"
       ],
       "hand_off": "Morgan: book a walk-through for a 3,200 sq ft, 5 bed 4 bath house in south Barrie, wants every two weeks.",
-      "why": "Over 2,000 sq ft, so no listed price applies. The agent may offer the walk-through; Morgan confirms the time.",
+      "why": "Over 2,000 sq ft, so no listed price applies. The agent offers the free walk-through and hands it to Morgan, who sets the time, so the outcome is a hand-off, not a price.",
       "subject": "Quote for a big house",
       "received": "Friday, November 27, 2026, 2:20 p.m."
     },
