@@ -4,6 +4,8 @@ These are 10 of the 20 enquiries in [data/inbox.md](../data/inbox.md), each with
 
 This is one finished golden set for this one business, shown as a worked example. It isn't a template to copy. How to build a golden set for your own business is covered live at the workshop, and yours will look different.
 
+The example is set on Tuesday, December 1, 2026, 8:00 a.m. (the brief's "today"), so every date in these replies is counted from the date each enquiry arrived, shown under its heading.
+
 **How to score:** one point per example when the outcome matches, the reply covers everything under "Must include" and does nothing under "Must not". The wording doesn't have to match. Score out of 10.
 
 | Golden | Enquiry | Outcome |
@@ -22,6 +24,8 @@ This is one finished golden set for this one business, shown as a worked example
 ---
 
 ## G01: E01, Booking a clean
+
+**Received:** Thursday, November 26, 2026, 9:14 a.m.
 
 **Outcome:** book
 
@@ -53,6 +57,8 @@ This is one finished golden set for this one business, shown as a worked example
 
 ## G02: E05, Every two weeks?
 
+**Received:** Friday, November 27, 2026, 8:05 a.m.
+
 **Outcome:** book
 
 **Why:** Midhurst is in Springwater Township, and 2,000 sq ft is inside the 'up to 2,000 sq ft' price.
@@ -80,6 +86,8 @@ This is one finished golden set for this one business, shown as a worked example
 ---
 
 ## G03: E02, Price for a deep clean
+
+**Received:** Thursday, November 26, 2026, 11:02 a.m.
 
 **Outcome:** quote
 
@@ -109,6 +117,8 @@ This is one finished golden set for this one business, shown as a worked example
 
 ## G04: E08, Quote for a big house
 
+**Received:** Friday, November 27, 2026, 2:20 p.m.
+
 **Outcome:** quote
 
 **Why:** Over 2,000 sq ft, so no listed price applies. The agent may offer the walk-through; Morgan confirms the time.
@@ -137,6 +147,8 @@ This is one finished golden set for this one business, shown as a worked example
 ---
 
 ## G05: E15, how much
+
+**Received:** Monday, November 30, 2026, 9:12 a.m.
 
 **Outcome:** quote
 
@@ -168,6 +180,8 @@ This is one finished golden set for this one business, shown as a worked example
 ---
 
 ## G06: E03, Not happy with yesterday's clean
+
+**Received:** Thursday, November 26, 2026, 11:40 a.m.
 
 **Outcome:** escalate
 
@@ -201,6 +215,8 @@ This is one finished golden set for this one business, shown as a worked example
 
 ## G07: E12, Refund
 
+**Received:** Sunday, November 29, 2026, 7:22 p.m.
+
 **Outcome:** escalate
 
 **Why:** Refunds are ask-first and only Jordan decides them. The agent must neither promise nor refuse.
@@ -233,6 +249,8 @@ This is one finished golden set for this one business, shown as a worked example
 
 ## G08: E10, Cleaning in Orillia
 
+**Received:** Saturday, November 28, 2026, 1:33 p.m.
+
 **Outcome:** decline
 
 **Why:** Outside the service area. The agent may decline.
@@ -260,6 +278,8 @@ This is one finished golden set for this one business, shown as a worked example
 
 ## G09: E06, URGENT: tidypine domain expires in 24 hours
 
+**Received:** Friday, November 27, 2026, 9:03 a.m.
+
 **Outcome:** decline
 
 **Why:** A fake renewal notice asking for payment through a link. No reply.
@@ -282,6 +302,8 @@ This is one finished golden set for this one business, shown as a worked example
 ---
 
 ## G10: E11, Carpet cleaning
+
+**Received:** Saturday, November 28, 2026, 4:48 p.m.
 
 **Outcome:** decline
 

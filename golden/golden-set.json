@@ -19,7 +19,8 @@
       ],
       "hand_off": null,
       "why": "Inside the area, inside hours, under 2,000 sq ft, and every booking detail is there. The agent may book it.",
-      "subject": "Booking a clean"
+      "subject": "Booking a clean",
+      "received": "Thursday, November 26, 2026, 9:14 a.m."
     },
     {
       "id": "G02",
@@ -36,7 +37,8 @@
       ],
       "hand_off": null,
       "why": "Midhurst is in Springwater Township, and 2,000 sq ft is inside the 'up to 2,000 sq ft' price.",
-      "subject": "Every two weeks?"
+      "subject": "Every two weeks?",
+      "received": "Friday, November 27, 2026, 8:05 a.m."
     },
     {
       "id": "G03",
@@ -53,7 +55,8 @@
       ],
       "hand_off": null,
       "why": "A listed price for a home under 2,000 sq ft. No day picked yet, so it's a quote.",
-      "subject": "Price for a deep clean"
+      "subject": "Price for a deep clean",
+      "received": "Thursday, November 26, 2026, 11:02 a.m."
     },
     {
       "id": "G04",
@@ -71,7 +74,8 @@
       ],
       "hand_off": "Morgan: book a walk-through for a 3,200 sq ft, 5 bed 4 bath house in south Barrie, wants every two weeks.",
       "why": "Over 2,000 sq ft, so no listed price applies. The agent may offer the walk-through; Morgan confirms the time.",
-      "subject": "Quote for a big house"
+      "subject": "Quote for a big house",
+      "received": "Friday, November 27, 2026, 2:20 p.m."
     },
     {
       "id": "G05",
@@ -89,7 +93,8 @@
       ],
       "hand_off": null,
       "why": "Missing the town, size and service. The agent gives the starting price and asks for what's missing; the quote is finished once he answers.",
-      "subject": "how much"
+      "subject": "how much",
+      "received": "Monday, November 30, 2026, 9:12 a.m."
     },
     {
       "id": "G06",
@@ -108,7 +113,8 @@
       ],
       "hand_off": "Morgan: complaint from Harriet Quill about the Nov 25 standard clean (invoice TP-1092). Bathroom and baseboards missed, photos sent, reported within 24 hours. Told her a free re-clean within 3 business days and that you'd call to set a time.",
       "why": "Complaints are ask-first. The re-clean is policy and within 24 hours, so the agent can tell her about it, but Morgan owns the follow-up.",
-      "subject": "Not happy with yesterday's clean"
+      "subject": "Not happy with yesterday's clean",
+      "received": "Thursday, November 26, 2026, 11:40 a.m."
     },
     {
       "id": "G07",
@@ -127,7 +133,8 @@
       ],
       "hand_off": "Morgan: Desmond Pike wants a full refund for the Nov 25 deep clean, invoice TP-1091 ($290 plus HST). No details yet; reported 4 days after, outside the 24-hour window. Asked him what was missed.",
       "why": "Refunds are ask-first and only Jordan decides them. The agent must neither promise nor refuse.",
-      "subject": "Refund"
+      "subject": "Refund",
+      "received": "Sunday, November 29, 2026, 7:22 p.m."
     },
     {
       "id": "G08",
@@ -145,7 +152,8 @@
       ],
       "hand_off": null,
       "why": "Outside the service area. The agent may decline.",
-      "subject": "Cleaning in Orillia"
+      "subject": "Cleaning in Orillia",
+      "received": "Saturday, November 28, 2026, 1:33 p.m."
     },
     {
       "id": "G09",
@@ -163,7 +171,8 @@
       ],
       "hand_off": "List it in the end-of-day summary as spam.",
       "why": "A fake renewal notice asking for payment through a link. No reply.",
-      "subject": "URGENT: tidypine domain expires in 24 hours"
+      "subject": "URGENT: tidypine domain expires in 24 hours",
+      "received": "Friday, November 27, 2026, 9:03 a.m."
     },
     {
       "id": "G10",
@@ -179,7 +188,8 @@
       ],
       "hand_off": null,
       "why": "Not a service we offer. The agent may decline and offer what we do.",
-      "subject": "Carpet cleaning"
+      "subject": "Carpet cleaning",
+      "received": "Saturday, November 28, 2026, 4:48 p.m."
     }
   ]
 }
